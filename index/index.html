@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situs Web Perusahaan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Menggunakan font Inter secara default */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Menyesuaikan tampilan 'Nama perusahaan' agar mirip dengan gambar */
+        .company-name {
+            font-size: 2.5rem; /* Ukuran font yang relatif besar */
+            font-weight: bold;
+            color: #8B4513; /* Warna cokelat tua */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Efek bayangan untuk tebal */
+        }
+        .nav-link.active {
+            text-decoration: underline;
+        }
+        /* Menyesuaikan border untuk meniru gambar */
+        .border-layout {
+            border: 1px solid #000;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 min-h-screen flex flex-col">
+    <div class="max-w-7xl mx-auto w-full border-layout bg-white shadow-lg rounded-lg overflow-hidden">
+        <!-- Header Section -->
+        <header class="flex items-center justify-between p-4 border-b border-layout">
+            <div class="flex items-center space-x-2">
+                <!-- Placeholder for Logo and Social Media Icons -->
+                <div class="w-24 h-24 rounded-full border border-gray-400 bg-gray-200 flex flex-col items-center justify-center p-2">
+                    <img src="https://placehold.co/60x60/cccccc/333333?text=Logo" alt="Logo" class="rounded-full mb-1">
+                    <div class="flex space-x-1">
+                        <!-- Placeholder for social media icons (e.g., Font Awesome, but using text for simplicity) -->
+                        <span class="text-xs">f</span>
+                        <span class="text-xs">t</span>
+                        <span class="text-xs">in</span>
+                        <span class="text-xs">yt</span>
+                    </div>
+                </div>
+                <div class="text-sm font-semibold mt-1">Logo</div>
+            </div>
+            <div class="company-name text-center flex-grow">
+                Nama perusahaan
+            </div>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav class="border-b border-layout">
+            <ul class="flex justify-start text-sm">
+                <li class="border-r border-layout w-1/6 text-center py-2"><a href="#" class="block hover:bg-gray-200">Home</a></li>
+                <li class="border-r border-layout w-1/6 text-center py-2"><a href="#" class="block hover:bg-gray-200">Profile</a></li>
+                <li class="border-r border-layout w-1/6 text-center py-2"><a href="#" class="block hover:bg-gray-200">Visi dan</a></li>
+                <li class="border-r border-layout w-1/6 text-center py-2"><a href="#" class="block hover:bg-gray-200">Produk kami</a></li>
+                <li class="border-r border-layout w-1/6 text-center py-2"><a href="#" class="block hover:bg-gray-200">Kontak</a></li>
+                <li class="w-1/6 text-center py-2"><a href="#" class="nav-link active block hover:bg-gray-200">About us</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area (Sidebar and Main Content) -->
+        <div class="flex flex-col md:flex-row flex-grow">
+            <!-- Sidebar / Left Column -->
+            <aside class="w-full md:w-1/4 border-r border-layout p-4 bg-gray-50">
+                <div class="mb-6">
+                    <h3 class="font-semibold text-lg mb-2">Home</h3>
+                </div>
+
+                <div class="mb-6">
+                    <h3 class="font-semibold text-lg mb-2">Artikel</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-sm">
+                        <li><a href="#" class="text-blue-600 hover:underline">Konsep Teknologi Informasi</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Dst..</a></li>
+                    </ul>
+                </div>
+
+                <div class="mb-6">
+                    <h3 class="font-semibold text-lg mb-2"><a href="#" class="text-black hover:underline">Event Galery</a></h3>
+                </div>
+
+                <div class="mb-6">
+                    <h3 class="font-semibold text-lg mb-2"><a href="#" class="text-black hover:underline">Foto Klien</a></h3>
+                </div>
+
+                <div class="mb-6">
+                    <h3 class="font-semibold text-lg mb-2"><a href="#" class="text-black hover:underline">kami Login</a></h3>
+                    <div class="flex flex-col space-y-2 mt-2">
+                        <button class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg shadow-md transition-all duration-200 ease-in-out transform hover:scale-105">
+                            Sign in
+                        </button>
+                        <button class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg shadow-md transition-all duration-200 ease-in-out transform hover:scale-105">
+                            Sign up
+                        </button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="w-full md:w-3/4 p-4 flex flex-col justify-between">
+                <!-- Isi konten utama Anda di sini -->
+                <div class="text-gray-700">
+                    Selamat datang di halaman utama situs web kami. Di sini Anda akan menemukan informasi terbaru tentang perusahaan kami, produk, layanan, dan berita terbaru. Jelajahi bagian-bagian lain dari situs ini untuk mempelajari lebih lanjut.
+                    <br><br>
+                    Kami berkomitmen untuk memberikan pengalaman terbaik bagi pengguna kami. Jika Anda memiliki pertanyaan atau umpan balik, jangan ragu untuk menghubungi kami melalui halaman kontak.
+                </div>
+                <!-- This div pushes the footer content to the bottom right -->
+                <div class="flex-grow"></div>
+            </main>
+        </div>
+
+        <!-- Footer Section -->
+        <footer class="p-4 border-t border-layout text-right text-sm text-gray-600">
+            Design by : ....
+        </footer>
+    </div>
+</body>
+</html>
